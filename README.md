@@ -1,6 +1,8 @@
 # ДЗ №1 (base): регрессия цены подержанных автомобилей + Streamlit
 
-**Приложение:** `<вставить ссылку на Streamlit Community Cloud>`
+**Приложение:** https://hw1-car-price-jonnypqkau2wzozdut4xqp.streamlit.app/
+
+**Репозиторий:** https://github.com/Zhikharevi/hw1-car-price-regression
 
 ## Что лежит в репозитории
 
