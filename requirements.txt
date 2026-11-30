@@ -1,0 +1,6 @@
+streamlit==1.67.0
+scikit-learn==1.9.1
+pandas==2.3.3
+numpy==2.3.5
+matplotlib==3.10.0
+seaborn==0.13.2
